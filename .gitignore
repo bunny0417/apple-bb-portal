@@ -1,0 +1,25 @@
+# Local dependencies, generated packages and keys
+node_modules/
+dist/
+*.zip
+*.crx
+*.pem
+*.p12
+*.key
+*.pfx
+.env
+.env.*
+# Never commit portal exports, personal recordings or logs
+*.csv
+*.tsv
+*.mov
+*.mp4
+*.webm
+*.har
+*.log
+# Editor and OS files
+.DS_Store
+._*
+.vscode/
+.idea/
+__pycache__/
